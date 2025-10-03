@@ -1,0 +1,91 @@
+<html lang="fa">
+<head>
+  <meta charset="UTF-8">
+  <title>ارتباط با ما</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <style>
+    body {
+      font-family: tahoma, sans-serif;
+      text-align: center;
+      direction: rtl;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      background-color: #fff;
+      border: 2px solid;
+      padding: 8px 12px;
+      margin: 6px;
+      min-width: 9em;
+      font-size: 17px;
+      border-radius: 0.4em;
+      transition: 0.4s;
+      font-weight: bold;
+      color: inherit;
+    }
+
+    .btn i, .btn svg {
+      margin-left: 6px;
+      font-size: 20px;
+      height: 20px;
+      width: 20px;
+      opacity: 0;          /* اول مخفی */
+      transition: 0.4s;
+    }
+
+    /* واتساپ */
+    .whatsapp { border-color: #25D366; color: #25D366; }
+    .whatsapp:hover { background-color: #25D366; color: #fff; }
+    .whatsapp:hover i { opacity: 1; }
+
+    /* تلگرام */
+    .telegram { border-color: #0088cc; color: #0088cc; }
+    .telegram:hover { background-color: #0088cc; color: #fff; }
+    .telegram:hover i { opacity: 1; }
+
+    /* بله */
+    .bale { border-color: #1E90FF; color: #1E90FF; }
+    .bale:hover { background-color: #1E90FF; color: #fff; }
+    .bale:hover svg { opacity: 1; }
+
+    /* روبیکا */
+    .rubika { border-color: #FF5722; color: #FF5722; }
+    .rubika:hover { background-color: #FF5722; color: #fff; }
+    .rubika:hover svg { opacity: 1; }
+
+    .btn svg path { fill: currentColor; }
+  </style>
+</head>
+<body>
+  <h2>انتخاب کنید:</h2>
+
+  <!-- واتساپ -->
+  <a href="https://wa.me/989125308208" class="btn whatsapp">
+    واتساپ <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- تلگرام -->
+  <a href="https://t.me/Tara_nom20" class="btn telegram">
+    تلگرام <i class="fab fa-telegram"></i>
+  </a>
+
+  <!-- بله -->
+  <a href="https://ble.im/username" class="btn bale">
+    بله
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+      <circle cx="256" cy="256" r="256" fill="currentColor"/>
+      <path d="M170 240c15-70 106-110 166-62 47 37 53 115 11 162-41 47-124 49-168-3-21-24-27-60-19-97z" fill="#fff"/>
+    </svg>
+  </a>
+
+  <!-- روبیکا -->
+  <a class="btn rubika" href="https://rubika.ir/username">
+    روبیکا
+    <img src="minimal.png" alt="روبیکا">
+  </a>
+
+</body>
+</html>
